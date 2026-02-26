@@ -1,0 +1,19 @@
+{
+  "name": "html5 compiler",
+  "short_name": "html5 compiler",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "description": "Éditeur de code mobile haute performance.",
+  "icons": [
+    {
+      "src": "https://image2url.com/r2/default/images/1772065336735-30c0120f-bd1f-4229-80f8-547ee96d8eef.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
